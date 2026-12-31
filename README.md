@@ -1,8 +1,9 @@
-# Instagram 账号推广池 / Instagramアカウント宣伝プール / Instagram Promo Pool
+# Instagram 账号推广池 / Instagramアカウント宣伝プール / Instagram Promo Pool / 인스타그램 계정 홍보 풀
 
 欢迎来到 **instagram-promo-pool**！这是一个分享和推广 Instagram 账号的公开仓库。  
 **instagram-promo-pool** へようこそ！ここはInstagramアカウントを共有・宣伝するための公開リポジトリです。  
-Welcome to **instagram-promo-pool**, a public repository for sharing and promoting Instagram accounts.
+Welcome to **instagram-promo-pool**, a public repository for sharing and promoting Instagram accounts.  
+**instagram-promo-pool**에 오신 것을 환영합니다! 이곳은 인스타그램 계정을 공유하고 홍보하기 위한 공개 저장소입니다.
 
 ---
 
@@ -78,3 +79,28 @@ Follow Namsun at **@bunny.namsun**, read her posts, like and comment, and share 
 - Share each other: introduce other participants to your friends or feature them on your own account.
 - Interact sincerely: follow, like, and comment, and try to return the support of people who engaged with you.
 - Only share accounts you own or have permission to promote. No spam, fake engagement, or sharing other people's private information.
+
+---
+
+## 🇰🇷 한국어
+
+### 🌟 추천 계정
+
+**남순이** — 인스타그램: [@bunny.namsun](https://www.instagram.com/bunny.namsun/)
+
+남순이 **@bunny.namsun**을 팔로우하고, 게시물을 읽고 좋아요와 댓글로 응원하며, 이 계정을 친구들에게도 공유해 주세요!
+
+### 이슈로 내 계정을 공유하는 방법
+
+1. 이 저장소 위쪽의 **Issues** 탭을 열고 **New issue**를 클릭하세요.
+2. 제목 예시: `[계정 홍보] @내사용자이름`
+3. 본문에 인스타그램 사용자 이름과 프로필 링크, 계정 소개, 주로 올리는 콘텐츠나 주제, 바라는 소통 방식을 적어 주세요.
+4. 내용을 확인한 뒤 이슈를 제출하면 다른 방문자들이 내 계정을 볼 수 있습니다.
+
+### 🤝 서로 공유하고 읽어주는 규칙
+
+- **내 계정을 올린 사람은 다른 참여자도 응원해야 합니다.** 자기 홍보만 해서는 안 됩니다.
+- 이슈에 올라온 다른 참여자의 계정을 방문해 게시물을 제대로 읽고 봐 주세요.
+- 서로 공유해 주세요: 다른 참여자의 계정을 친구에게 소개하거나 내 계정에서 소개해 주세요.
+- 진심으로 소통해 주세요: 팔로우, 좋아요, 댓글을 남기고, 나를 응원해 준 사람에게는 최대한 보답해 주세요.
+- 본인 계정이나 홍보 허락을 받은 계정만 공유해 주세요. 스팸, 허위 소통, 다른 사람의 개인정보 공개는 금지합니다.
